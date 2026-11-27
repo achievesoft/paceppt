@@ -26,7 +26,7 @@ PacePPT keeps these files in its own folder for your Windows user account:
 
 Slide titles are shown on your screen but are not saved. PacePPT does not write slide text to the log, and it removes your Windows user name and presentation file names from it. A saved file location can include your Windows user name, because it is part of where the file is.
 
-These files stay on your computer.
+These files stay on your computer. Uninstalling PacePPT deletes them.
 
 ### What we receive
 
@@ -41,7 +41,7 @@ The **Write an e-mail**, **User guide** and **Privacy policy** buttons in PacePP
 
 ### Keeping and deleting your data
 
-The files stay until you delete them. To delete them, close PacePPT and delete its folder; the [user guide](./) says where it is.
+The files stay until you delete them or uninstall PacePPT. To delete them yourself, open the folder (right-click the PacePPT tray icon, choose **About PacePPT**, then **Open log folder**), close PacePPT, and delete the files.
 
 ### Changes
 

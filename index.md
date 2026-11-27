@@ -277,7 +277,7 @@ If something went wrong, attach `PacePPT.log`.
 
 ## Your data
 
-PacePPT does not use the internet and sends nothing anywhere. It keeps its files in `%APPDATA%\PacePPT` (paste that into the Windows Explorer address bar):
+PacePPT does not use the internet and sends nothing anywhere. It keeps its files in its own data folder on your computer. To open that folder, right-click the tray icon, choose **About PacePPT**, and click **Open log folder**. Uninstalling PacePPT deletes the folder and everything in it. The files are:
 
 | File | What is in it |
 |---|---|
