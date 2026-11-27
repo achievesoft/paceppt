@@ -6,7 +6,7 @@ title: PacePPT privacy policy
 
 [User guide](./)
 
-*Effective 27 November 2026.* PacePPT is published by Chris at Achieve Providers ("we").
+*Effective 27 November 2026.* PacePPT is published by Chris Z ("we").
 
 **In short:** PacePPT works on your computer. It does not send your information to us or to anyone else. It has no accounts, no advertising and no tracking, and it does not use the internet by itself. It does not record your screen, camera, microphone or what you type.
 

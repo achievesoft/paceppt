@@ -12,7 +12,7 @@ PacePPT is a small, see-through window that floats on top of your full-screen sl
 
 PacePPT never touches your slides. It only watches PowerPoint, so your clicker and arrow keys keep working exactly as before.
 
-> Version 1.0 beta, published by Chris at Achieve Providers.
+> Version 1.0 beta, published by Chris Z.
 
 ---
 
